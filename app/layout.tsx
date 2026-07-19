@@ -1,13 +1,10 @@
 import type { Metadata } from "next";
 import { Fraunces, Inter } from "next/font/google";
 import "./globals.css";
-import Header from "@/components/headers/Header";
-import Footer from "@/components/Footer";
-import { CookieConsent } from "@/components/CookieConsent";
 import EditorBridge from "@/components/__kodagen/EditorBridge";
 import FilmGrain from "@/components/motion/FilmGrain";
-import { CartProvider } from "@/components/cart/CartContext";
-import { CartFlow } from "@/components/cart/CartFlow";
+import { CookieConsent } from "@/components/CookieConsent";
+import { PublicChrome } from "@/components/PublicChrome";
 import { siteConfig } from "@/content/site-config";
 
 const fraunces = Fraunces({
@@ -53,12 +50,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${fraunces.variable} ${inter.variable}`}>
       <body>
-        <CartProvider brandSlug="diet-proof-atelier">
-          <Header />
-          <main>{children}</main>
-          <Footer />
-          <CartFlow />
-        </CartProvider>
+        <PublicChrome>{children}</PublicChrome>
         <FilmGrain opacity={0.035} />
         <CookieConsent />
         <EditorBridge />

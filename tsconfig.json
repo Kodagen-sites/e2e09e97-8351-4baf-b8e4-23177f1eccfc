@@ -26,6 +26,18 @@
     "paths": {
       "@/*": [
         "./*"
+      ],
+      "@kodagen/catalog-engine": [
+        "./lib/engines/catalog/index.ts"
+      ],
+      "@kodagen/booking-engine": [
+        "./lib/engines/_stub.ts"
+      ],
+      "@kodagen/crm-engine": [
+        "./lib/engines/_stub.ts"
+      ],
+      "@kodagen/tickets-engine": [
+        "./lib/engines/_stub.ts"
       ]
     }
   },

@@ -68,6 +68,7 @@ export const siteConfig = {
   headerVariant: "center-logo-split",
   footerVariant: "FT2",
   industry: "ecommerce",
+  templateId: "fashion-v1",
   cartVariant: "C1",
 
   currency: {

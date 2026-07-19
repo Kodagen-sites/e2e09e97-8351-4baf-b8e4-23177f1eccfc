@@ -1,10 +1,16 @@
-import { Suspense } from "react";
-import OrderConfirmationClient from "./OrderConfirmationClient";
+import { redirect } from "next/navigation";
 
-export default function OrderConfirmationPage() {
-  return (
-    <Suspense fallback={<div className="min-h-screen" />}>
-      <OrderConfirmationClient />
-    </Suspense>
-  );
+export default async function OrderConfirmationRedirectPage({
+  searchParams,
+}: {
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
+}) {
+  const sp = await searchParams;
+  const qs = new URLSearchParams();
+  for (const [k, v] of Object.entries(sp)) {
+    if (Array.isArray(v)) v.forEach((x) => qs.append(k, x));
+    else if (v != null) qs.set(k, v);
+  }
+  const suffix = qs.toString();
+  redirect(`/order/confirmed${suffix ? `?${suffix}` : ""}`);
 }
