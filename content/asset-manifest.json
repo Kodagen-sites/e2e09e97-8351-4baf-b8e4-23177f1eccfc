@@ -1,0 +1,27 @@
+{
+  "bucket": "site-assets",
+  "projectId": "e2e09e97-8351-4baf-b8e4-23177f1eccfc",
+  "ref": "",
+  "images": {
+    "section-services-hero": "https://images.unsplash.com/photo-1655682604476-96976c1917fb?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw0fHxhZnJpY2FuJTIwZmFzaGlvbiUyMGRlc2lnbmVyJTIwZmFicmljfGVufDF8MHx8fDE3ODQ0Mzc2MzJ8MA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "section-cta": "https://images.unsplash.com/photo-1672330205176-e3a5967fde09?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw3fHx3YXJtJTIwdGVycmFjb3R0YSUyMGxpbmVuJTIwdGV4dHVyZXxlbnwxfDB8fHwxNzg0NDM3NjMyfDA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "og-image": "https://images.unsplash.com/photo-1607656304037-49ad16c8d2cb?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw1fHxhZnJpY2FuJTIwd29tYW4lMjBmYXNoaW9uJTIwZWRpdG9yaWFsfGVufDF8MHx8fDE3ODQ0Mzc2MzJ8MA&ixlib=rb-4.1.0&w=1200&h=630&fit=crop&q=80&auto=format",
+    "service-headwraps": "https://images.unsplash.com/photo-1539351761715-02601e07fadb?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw4fHxhZnJpY2FuJTIwd29tYW4lMjBoZWFkd3JhcCUyMGVhcnRoeXxlbnwxfDF8fHwxNzg0NDM3NjMzfDA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "service-two-piece-sets": "https://images.unsplash.com/photo-1773859095615-141a2564298b?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw4fHxhZnJpY2FuJTIwd29tYW4lMjB0d28lMjBwaWVjZSUyMGxpbmVuJTIwc2V0fGVufDF8MXx8fDE3ODQ0Mzc2MzN8MA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "gallery-1": "https://images.unsplash.com/photo-1542513217-0b0eedf7005d?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw5fHxhZnJpY2FuJTIwZmFzaGlvbiUyMGVkaXRvcmlhbCUyMHBvcnRyYWl0fGVufDF8MXx8fDE3ODQ0Mzc2MzN8MA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "service-dresses": "https://images.unsplash.com/photo-1780245747698-053b2d299418?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHwyfHxhZnJpY2FuJTIwd29tYW4lMjBidXJudCUyMG9yYW5nZSUyMGRyZXNzfGVufDF8MXx8fDE3ODQ0Mzc2MzN8MA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "gallery-2": "https://images.unsplash.com/photo-1730344996660-d1546a562884?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHwxMHx8YWZyaWNhbiUyMGZhc2hpb24lMjBtb2RlbCUyMGVhcnRoeSUyMHRvbmVzfGVufDF8MHx8fDE3ODQ0Mzc2MzR8MA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "gallery-3": "https://images.unsplash.com/photo-1578509566163-068acd11b8e7?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHwxfHxhZnJpY2FuJTIwZmFzaGlvbiUyMGRldGFpbCUyMGZhYnJpY3xlbnwxfDF8fHwxNzg0NDM3NjM0fDA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "gallery-4": "https://images.unsplash.com/photo-1554882195-8cf792f9a571?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHwyfHxhZnJpY2FuJTIwZmFzaGlvbiUyMHJ1bndheSUyMHdhcm0lMjBwYWxldHRlfGVufDF8MHx8fDE3ODQ0Mzc2MzR8MA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "gallery-6": "https://images.unsplash.com/photo-1707716791591-9bc88953fb2a?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw0fHxhZnJpY2FuJTIwZmFzaGlvbiUyMGJvdXRpcXVlJTIwZGlzcGxheXxlbnwxfDB8fHwxNzg0NDM3NjM0fDA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "section-story": "https://images.unsplash.com/photo-1659523579746-4be140f9f1e7?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw0fHxhZnJpY2FuJTIwc2VhbXN0cmVzcyUyMGF0ZWxpZXIlMjBoYW5kc3xlbnwxfDB8fHwxNzg0NDM3NjM1fDA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "section-manifesto": "https://images.unsplash.com/photo-1630347794192-22f1895bb934?ixid=M3w5MjY4OTB8MHwxfHNlYXJjaHw3fHxsaW5lbiUyMGZhYnJpYyUyMHRleHR1cmUlMjB3YXJtJTIwbmV1dHJhbHxlbnwxfDB8fHwxNzg0NDM3NjM2fDA&ixlib=rb-4.1.0&w=1920&h=1080&fit=crop&q=80&auto=format",
+    "scene-1-end": "https://kodagen-site-assets.s3.eu-west-1.amazonaws.com/site-assets/e2e09e97-8351-4baf-b8e4-23177f1eccfc/images/scene-1-end.png",
+    "scene-1-start": "https://kodagen-site-assets.s3.eu-west-1.amazonaws.com/site-assets/e2e09e97-8351-4baf-b8e4-23177f1eccfc/images/scene-1-start.png"
+  },
+  "videos": {
+    "scene-1": "https://kodagen-site-assets.s3.eu-west-1.amazonaws.com/site-assets/e2e09e97-8351-4baf-b8e4-23177f1eccfc/videos/scene-1.mp4"
+  },
+  "frames": {},
+  "updatedAt": "2026-07-19T05:08:47.114Z"
+}

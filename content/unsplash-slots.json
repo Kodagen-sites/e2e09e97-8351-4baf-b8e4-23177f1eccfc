@@ -1,0 +1,19 @@
+[
+  { "slot": "section-about-hero",    "keyword": "african fashion atelier studio",       "orientation": "landscape" },
+  { "slot": "section-contact-hero",  "keyword": "lagos fashion boutique interior",       "orientation": "landscape" },
+  { "slot": "section-services-hero", "keyword": "african fashion designer fabric",       "orientation": "landscape" },
+  { "slot": "section-cta",           "keyword": "warm terracotta linen texture",         "orientation": "landscape" },
+  { "slot": "og-image",              "keyword": "african woman fashion editorial",       "orientation": "landscape", "w": 1200, "h": 630 },
+  { "slot": "service-dresses",       "keyword": "african woman burnt orange dress",      "orientation": "portrait" },
+  { "slot": "service-two-piece-sets","keyword": "african woman two piece linen set",     "orientation": "portrait" },
+  { "slot": "service-headwraps",     "keyword": "african woman headwrap earthy",         "orientation": "portrait" },
+  { "slot": "service-drops",         "keyword": "seasonal fashion drop rack sienna",     "orientation": "portrait" },
+  { "slot": "gallery-1",             "keyword": "african fashion editorial portrait",    "orientation": "portrait" },
+  { "slot": "gallery-2",             "keyword": "african fashion model earthy tones",    "orientation": "landscape" },
+  { "slot": "gallery-3",             "keyword": "african fashion detail fabric",         "orientation": "portrait" },
+  { "slot": "gallery-4",             "keyword": "african fashion runway warm palette",   "orientation": "landscape" },
+  { "slot": "gallery-5",             "keyword": "african woman burnt sienna outfit",     "orientation": "portrait" },
+  { "slot": "gallery-6",             "keyword": "african fashion boutique display",      "orientation": "landscape" },
+  { "slot": "section-story",         "keyword": "african seamstress atelier hands",      "orientation": "landscape" },
+  { "slot": "section-manifesto",     "keyword": "linen fabric texture warm neutral",     "orientation": "landscape" }
+]
